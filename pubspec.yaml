@@ -1,0 +1,59 @@
+name: penguin_slide
+description: "Penguin Slide - An Antarctic endless runner game"
+publish_to: "none"
+
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flame: ^1.34.0
+  flame_audio: ^2.11.0
+  shared_preferences: ^2.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    # Player
+    - assets/images/player/
+    # Obstacles
+    - assets/images/obstacles/ice_chunk/
+    - assets/images/obstacles/snowdrift/
+    - assets/images/obstacles/ice_crack/
+    # Enemies
+    - assets/images/enemies/seal/
+    - assets/images/enemies/orca/
+    # Power-ups (pickup animations)
+    - assets/images/powerups/static/
+    - assets/images/powerups/ice_shield/
+    - assets/images/powerups/fish_magnet/
+    - assets/images/powerups/rocket_boost/
+    - assets/images/powerups/slow_motion/
+    # Power-ups (active-state overlays)
+    - assets/images/powerups/ice_shield_active/
+    - assets/images/powerups/fish_magnet_active/
+    - assets/images/powerups/rocket_boost_active/
+    - assets/images/powerups/slow_motion_active/
+    # Backgrounds
+    - assets/images/backgrounds/
+    - assets/images/backgrounds/layers/
+    # UI
+    - assets/images/ui/main/
+    - assets/images/ui/play/
+    - assets/images/ui/continue/
+    - assets/images/ui/game_over/
+    # Logo
+    - assets/images/logo/
+    # Audio
+    - assets/audio/
